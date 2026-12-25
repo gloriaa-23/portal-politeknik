@@ -1,0 +1,216 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+@theme {
+    /* Typography */
+    --font-display: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-headline: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-title: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-label: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+    /* Institutional palette */
+    --color-corporate-red: #A6192E;
+    --color-dark-maroon: #590D19;
+    --color-crimson-red: #C8102E;
+    --color-primary: #A6192E;
+    --color-on-primary: #FFFFFF;
+    --color-primary-container: #FFEDEC;
+    --color-on-primary-container: #400009;
+    --color-secondary: #590D19;
+    --color-on-secondary: #FFFFFF;
+    --color-secondary-container: #FFDADA;
+    --color-on-secondary-container: #40000B;
+    --color-accent: #C8102E;
+    --color-on-accent: #FFFFFF;
+    --color-background: #F5F6F8;
+    --color-on-background: #18181B;
+    --color-surface: #FFFFFF;
+    --color-on-surface: #18181B;
+    --color-surface-variant: #F5F6F8;
+    --color-on-surface-variant: #52525B;
+    --color-outline: #71717A;
+    --color-outline-variant: #E4E4E7;
+    --color-success: #15803D;
+    --color-on-success: #FFFFFF;
+    --color-success-container: #DCFCE7;
+    --color-on-success-container: #14532D;
+    --color-warning: #B45309;
+    --color-on-warning: #FFFFFF;
+    --color-warning-container: #FEF3C7;
+    --color-on-warning-container: #78350F;
+    --color-error: #B91C1C;
+    --color-on-error: #FFFFFF;
+    --color-error-container: #FEE2E2;
+    --color-on-error-container: #7F1D1D;
+
+    /* Radius */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+
+    /* Spacing */
+    --spacing-gutter-xs: 4px;
+    --spacing-gutter-sm: 8px;
+    --spacing-gutter-md: 16px;
+    --spacing-gutter-lg: 24px;
+    --spacing-gutter-xl: 32px;
+    --spacing-section: 48px;
+    --spacing-page-margin: 24px;
+
+    /* Type scale */
+    --text-display-lg: 44px;
+    --text-display-lg--line-height: 52px;
+    --text-display-lg--letter-spacing: -0.5px;
+    --text-display-lg--font-weight: 700;
+
+    --text-display-lg-mobile: 32px;
+    --text-display-lg-mobile--line-height: 40px;
+    --text-display-lg-mobile--letter-spacing: -0.25px;
+    --text-display-lg-mobile--font-weight: 700;
+
+    --text-headline-lg: 36px;
+    --text-headline-lg--line-height: 44px;
+    --text-headline-lg--letter-spacing: -0.3px;
+    --text-headline-lg--font-weight: 700;
+
+    --text-headline-lg-mobile: 28px;
+    --text-headline-lg-mobile--line-height: 36px;
+    --text-headline-lg-mobile--letter-spacing: -0.2px;
+    --text-headline-lg-mobile--font-weight: 700;
+
+    --text-headline-md: 28px;
+    --text-headline-md--line-height: 36px;
+    --text-headline-md--letter-spacing: -0.2px;
+    --text-headline-md--font-weight: 700;
+
+    --text-headline-sm: 22px;
+    --text-headline-sm--line-height: 28px;
+    --text-headline-sm--letter-spacing: -0.1px;
+    --text-headline-sm--font-weight: 600;
+
+    --text-title-lg: 20px;
+    --text-title-lg--line-height: 28px;
+    --text-title-lg--font-weight: 600;
+
+    --text-title-md: 16px;
+    --text-title-md--line-height: 24px;
+    --text-title-md--font-weight: 600;
+
+    --text-title-sm: 15px;
+    --text-title-sm--line-height: 22px;
+    --text-title-sm--font-weight: 600;
+
+    --text-body-lg: 16px;
+    --text-body-lg--line-height: 24px;
+    --text-body-lg--font-weight: 400;
+
+    --text-body-md: 14px;
+    --text-body-md--line-height: 22px;
+    --text-body-md--font-weight: 400;
+
+    --text-body-sm: 12px;
+    --text-body-sm--line-height: 18px;
+    --text-body-sm--font-weight: 400;
+
+    --text-label-lg: 14px;
+    --text-label-lg--line-height: 20px;
+    --text-label-lg--letter-spacing: 0.1px;
+    --text-label-lg--font-weight: 600;
+
+    --text-label-md: 12px;
+    --text-label-md--line-height: 16px;
+    --text-label-md--letter-spacing: 0.2px;
+    --text-label-md--font-weight: 600;
+
+    --text-label-sm: 12px;
+    --text-label-sm--line-height: 16px;
+    --text-label-sm--letter-spacing: 0.2px;
+    --text-label-sm--font-weight: 500;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+        font-family: var(--font-body);
+        color: var(--color-on-surface);
+        background-color: var(--color-background);
+        overflow-x: hidden;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        font-family: var(--font-headline);
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
+}
+
+@layer components {
+    .field-label {
+        @apply block text-label-md text-on-surface mb-1.5;
+    }
+
+    .field-input {
+        @apply w-full rounded-md border border-outline-variant bg-surface px-3.5 py-2.5 text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary transition-colors;
+    }
+
+    .field-input-error {
+        @apply border-error focus:border-error focus:ring-error;
+    }
+
+    .field-error {
+        @apply mt-1 text-body-sm text-error;
+    }
+
+    .btn-primary {
+        @apply inline-flex items-center justify-center gap-2 rounded-md bg-primary px-5 py-2.5 text-label-lg text-on-primary hover:bg-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors;
+    }
+
+    .btn-secondary {
+        @apply inline-flex items-center justify-center gap-2 rounded-md border border-outline-variant bg-surface px-5 py-2.5 text-label-lg text-on-surface hover:border-primary hover:text-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors;
+    }
+
+    .btn-danger {
+        @apply inline-flex items-center justify-center gap-2 rounded-md bg-error px-4 py-2 text-label-md text-on-error hover:bg-on-error-container focus:outline-none focus-visible:ring-2 focus-visible:ring-error focus-visible:ring-offset-2 transition-colors;
+    }
+
+    .badge-open {
+        @apply inline-flex items-center gap-1 rounded-full bg-success-container px-2.5 py-1 text-label-sm text-on-success-container;
+    }
+
+    .badge-closed {
+        @apply inline-flex items-center gap-1 rounded-full bg-error-container px-2.5 py-1 text-label-sm text-on-error-container;
+    }
+
+    .badge-neutral {
+        @apply inline-flex items-center gap-1 rounded-full bg-primary-container px-2.5 py-1 text-label-sm text-primary;
+    }
+
+    .admin-table {
+        @apply w-full text-left text-body-md;
+    }
+
+    .admin-table thead th {
+        @apply bg-background px-4 py-3 text-label-md text-on-surface-variant uppercase tracking-wide whitespace-nowrap;
+    }
+
+    .admin-table tbody td {
+        @apply px-4 py-3.5 align-middle border-t border-outline-variant;
+    }
+}

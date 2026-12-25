@@ -1,0 +1,475 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pengumuman — Portal Politeknik Cipta Teknologi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'corporate-red': '#A6192E',
+        'dark-maroon': '#590D19',
+        'crimson-red': '#C8102E',
+        'primary': '#A6192E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEC',
+        'on-primary-container': '#400009',
+        'secondary': '#590D19',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFDADA',
+        'on-secondary-container': '#40000B',
+        'accent': '#C8102E',
+        'on-accent': '#FFFFFF',
+        'background': '#F5F6F8',
+        'on-background': '#18181B',
+        'surface': '#FFFFFF',
+        'on-surface': '#18181B',
+        'surface-variant': '#F5F6F8',
+        'on-surface-variant': '#52525B',
+        'outline': '#71717A',
+        'outline-variant': '#E4E4E7',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Information Bar -->
+  <div class="bg-secondary text-on-secondary border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-2 flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-lg">
+        <span class="inline-flex items-center gap-1.5 text-body-sm">
+          <i data-lucide="phone" class="w-3.5 h-3.5" aria-hidden="true"></i>
+          <span class="tabular-nums">(021) 5890-4412</span>
+        </span>
+        <span class="inline-flex items-center gap-1.5 text-body-sm">
+          <i data-lucide="mail" class="w-3.5 h-3.5" aria-hidden="true"></i>
+          <span>info@politeknikciptateknologi.ac.id</span>
+        </span>
+        <span class="inline-flex items-center gap-1.5 text-body-sm">
+          <i data-lucide="clock" class="w-3.5 h-3.5" aria-hidden="true"></i>
+          <span>Senin–Jumat, 08.00–16.00 WIB</span>
+        </span>
+      </div>
+      <div class="flex items-center gap-gutter-md">
+        <a href="#portal-admin" class="inline-flex items-center gap-1.5 text-label-md text-on-secondary hover:underline">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5" aria-hidden="true"></i>
+          <span>Portal Administrator</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="bg-surface border-b border-outline-variant sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-3.5 flex items-center justify-between gap-gutter-lg">
+      <a href="../beranda/Beranda.html" class="flex items-center gap-3 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="40" height="40" rx="6" fill="#A6192E"></rect>
+          <path d="M20 7L31 12.5V21C31 27.6 26.2 32.8 20 34.5C13.8 32.8 9 27.6 9 21V12.5L20 7Z" stroke="#FFFFFF" stroke-width="2"></path>
+          <path d="M15 20L18.5 23.5L25.5 16.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-secondary leading-tight">Politeknik Cipta Teknologi</span>
+          <span class="font-body text-label-sm text-on-surface-variant">Pendidikan Vokasi &amp; Kemitraan Industri</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navigasi Utama" class="flex items-center gap-5">
+        <a href="../beranda/Beranda.html" class="text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Beranda</a>
+        <a href="../profil-institusi/ProfilInstitusi.html" class="text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Profil</a>
+        <a href="../program-studi/ProgramStudi.html" class="text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Program Studi</a>
+        <a href="../mitra-industri/MitraIndustri.html" class="text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Mitra Industri</a>
+        <a href="../lowongan-magang/LowonganMagang.html" class="text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Lowongan Magang</a>
+        <a href="#pengumuman" class="text-label-lg text-primary border-b-2 border-primary py-1" aria-current="page">Berita &amp; Pengumuman</a>
+        <a href="../beranda/Beranda.html#fasilitas" class="text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Fasilitas</a>
+        <a href="#kontak" class="text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="pengumuman" class="flex-1 bg-background">
+
+    <!-- Page Header & Breadcrumb -->
+    <section class="bg-surface border-b border-outline-variant py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-md">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+          <a href="../beranda/Beranda.html" class="hover:text-primary transition-colors duration-state-change">Beranda</a>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-outline" aria-hidden="true"></i>
+          <span class="text-on-surface font-medium" aria-current="page">Pengumuman</span>
+        </nav>
+
+        <div class="grid grid-cols-12 gap-gutter-xl items-end">
+          <div class="col-span-8 flex flex-col gap-3">
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-secondary">Pengumuman Resmi</h1>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty max-w-3xl">
+              Informasi resmi terkait jadwal akademik, pendaftaran magang industri, uji sertifikasi kompetensi, dan program beasiswa Politeknik Cipta Teknologi.
+            </p>
+          </div>
+          <div class="col-span-4 flex justify-end gap-3">
+            <a href="../berita/Berita.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-2 rounded bg-surface text-primary border border-primary px-4 py-2.5 text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+              <i data-lucide="newspaper" class="w-4 h-4" aria-hidden="true"></i>
+              <span data-design-text-token="label-lg">Lihat Berita Kampus</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Filter Bar -->
+    <section class="pt-gutter-xl pb-gutter-lg">
+      <div class="max-w-7xl mx-auto px-gutter-lg">
+        <div class="bg-surface border border-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-2" role="group" aria-label="Filter Kategori Pengumuman">
+            <button type="button" data-filter="all" class="cat-btn rounded bg-primary text-on-primary px-3.5 py-2 text-label-md">Semua</button>
+            <button type="button" data-filter="Magang &amp; Karier" class="cat-btn rounded border border-outline-variant bg-surface text-on-surface px-3.5 py-2 text-label-md hover:border-primary hover:text-primary transition-colors duration-state-change">Magang &amp; Karier</button>
+            <button type="button" data-filter="Akademik" class="cat-btn rounded border border-outline-variant bg-surface text-on-surface px-3.5 py-2 text-label-md hover:border-primary hover:text-primary transition-colors duration-state-change">Akademik</button>
+            <button type="button" data-filter="Beasiswa" class="cat-btn rounded border border-outline-variant bg-surface text-on-surface px-3.5 py-2 text-label-md hover:border-primary hover:text-primary transition-colors duration-state-change">Beasiswa</button>
+            <button type="button" data-filter="Kemahasiswaan" class="cat-btn rounded border border-outline-variant bg-surface text-on-surface px-3.5 py-2 text-label-md hover:border-primary hover:text-primary transition-colors duration-state-change">Kemahasiswaan</button>
+          </div>
+          <span id="pengumuman-count" class="text-body-sm text-on-surface-variant tabular-nums">6 pengumuman resmi</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Announcement List + Detailed Information Split -->
+    <section class="pb-section">
+      <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left Column: Announcement List (5 Columns) -->
+        <div class="col-span-5 flex flex-col gap-3" id="announcement-list">
+
+          <!-- Item 1 (Selected by default) -->
+          <button type="button" data-id="ann-1" data-category="Magang &amp; Karier" class="ann-item text-left bg-surface border-2 border-primary rounded-lg p-gutter-lg flex flex-col gap-2 shadow-sm transition-colors duration-state-change">
+            <div class="flex items-center justify-between gap-2 w-full">
+              <span class="px-2.5 py-0.5 rounded bg-primary-container text-on-primary-container text-label-sm">Magang &amp; Karier</span>
+              <span class="text-body-sm text-on-surface-variant tabular-nums">22 Mei 2026</span>
+            </div>
+            <h2 class="font-title text-title-md text-secondary text-balance">
+              Pembukaan Pendaftaran Magang Industri Semester Genap Tahun Akademik 2026/2027
+            </h2>
+            <p class="font-body text-body-sm text-on-surface-variant text-pretty">
+              Batas akhir unggah berkas lamaran dan portofolio mahasiswa tingkat akhir pada 15 Juni 2026.
+            </p>
+          </button>
+
+          <!-- Item 2 -->
+          <button type="button" data-id="ann-2" data-category="Akademik" class="ann-item text-left bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-2 hover:border-primary transition-colors duration-state-change">
+            <div class="flex items-center justify-between gap-2 w-full">
+              <span class="px-2.5 py-0.5 rounded bg-primary-container text-on-primary-container text-label-sm">Akademik</span>
+              <span class="text-body-sm text-on-surface-variant tabular-nums">19 Mei 2026</span>
+            </div>
+            <h2 class="font-title text-title-md text-secondary text-balance">
+              Jadwal Pelaksanaan Uji Sertifikasi Kompetensi BNSP Gelombang II Tahun 2026
+            </h2>
+            <p class="font-body text-body-sm text-on-surface-variant text-pretty">
+              Wajib diikuti oleh seluruh mahasiswa semester 6 (D3) dan semester 8 (D4) sebelum sidang tugas akhir.
+            </p>
+          </button>
+
+          <!-- Item 3 -->
+          <button type="button" data-id="ann-3" data-category="Beasiswa" class="ann-item text-left bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-2 hover:border-primary transition-colors duration-state-change">
+            <div class="flex items-center justify-between gap-2 w-full">
+              <span class="px-2.5 py-0.5 rounded bg-primary-container text-on-primary-container text-label-sm">Beasiswa</span>
+              <span class="text-body-sm text-on-surface-variant tabular-nums">15 Mei 2026</span>
+            </div>
+            <h2 class="font-title text-title-md text-secondary text-balance">
+              Penetapan Penerima Beasiswa Prestasi Vokasi &amp; Kemitraan Industri Tahun 2026
+            </h2>
+            <p class="font-body text-body-sm text-on-surface-variant text-pretty">
+              Daftar mahasiswa penerima beasiswa potongan biaya pendidikan dan tunjangan riset terapan.
+            </p>
+          </button>
+
+          <!-- Item 4 -->
+          <button type="button" data-id="ann-4" data-category="Akademik" class="ann-item text-left bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-2 hover:border-primary transition-colors duration-state-change">
+            <div class="flex items-center justify-between gap-2 w-full">
+              <span class="px-2.5 py-0.5 rounded bg-primary-container text-on-primary-container text-label-sm">Akademik</span>
+              <span class="text-body-sm text-on-surface-variant tabular-nums">10 Mei 2026</span>
+            </div>
+            <h2 class="font-title text-title-md text-secondary text-balance">
+              Kalender Akademik &amp; Jadwal Pengisian Kartu Rencana Studi (KRS) Semester Gasal
+            </h2>
+            <p class="font-body text-body-sm text-on-surface-variant text-pretty">
+              Pengisian KRS daring dibuka mulai 3 hingga 14 Agustus 2026 melalui sistem informasi akademik.
+            </p>
+          </button>
+
+          <!-- Item 5 -->
+          <button type="button" data-id="ann-5" data-category="Kemahasiswaan" class="ann-item text-left bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-2 hover:border-primary transition-colors duration-state-change">
+            <div class="flex items-center justify-between gap-2 w-full">
+              <span class="px-2.5 py-0.5 rounded bg-primary-container text-on-primary-container text-label-sm">Kemahasiswaan</span>
+              <span class="text-body-sm text-on-surface-variant tabular-nums">04 Mei 2026</span>
+            </div>
+            <h2 class="font-title text-title-md text-secondary text-balance">
+              Rekrutmen Delegasi Kompetisi Inovasi Teknologi Vokasi Tingkat Nasional
+            </h2>
+            <p class="font-body text-body-sm text-on-surface-variant text-pretty">
+              Seleksi proposal tim lintas program studi untuk kategori IoT, otomasi manufaktur, dan aplikasi web.
+            </p>
+          </button>
+
+        </div>
+
+        <!-- Right Column: Detailed Announcement Information (7 Columns) -->
+        <div class="col-span-7 bg-surface border border-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-lg" id="announcement-detail">
+          <div class="flex flex-col gap-3 pb-gutter-lg border-b border-outline-variant">
+            <div class="flex items-center justify-between gap-3">
+              <div class="flex items-center gap-2.5">
+                <span id="detail-category" class="px-2.5 py-0.5 rounded bg-primary-container text-on-primary-container text-label-sm">Magang &amp; Karier</span>
+                <span class="px-2.5 py-0.5 rounded bg-success-container text-on-success-container text-label-sm">Berlaku</span>
+              </div>
+              <span id="detail-date" class="inline-flex items-center gap-1.5 text-body-sm text-on-surface-variant tabular-nums">
+                <i data-lucide="calendar" class="w-4 h-4 text-outline" aria-hidden="true"></i>
+                <span>22 Mei 2026</span>
+              </span>
+            </div>
+
+            <h2 id="detail-title" class="font-headline text-headline-sm text-secondary text-balance">
+              Pembukaan Pendaftaran Magang Industri Semester Genap Tahun Akademik 2026/2027
+            </h2>
+
+            <div class="flex items-center gap-6 text-body-sm text-on-surface-variant">
+              <span>Nomor: <strong id="detail-number" class="text-on-surface font-medium tabular-nums">142/PCT-PKI/V/2026</strong></span>
+              <span>Penerbit: <strong id="detail-issuer" class="text-on-surface font-medium">Pusat Karier &amp; Kemitraan Industri</strong></span>
+            </div>
+          </div>
+
+          <div id="detail-body" class="flex flex-col gap-4 font-body text-body-md text-on-surface text-pretty">
+            <p>
+              Sehubungan dengan pelaksanaan program magang industri wajib bagi mahasiswa Diploma III (semester 6) dan Sarjana Terapan (semester 7 &amp; 8), Pusat Karier &amp; Kemitraan Industri Politeknik Cipta Teknologi resmi membuka pendaftaran penempatan magang pada 48 perusahaan mitra.
+            </p>
+            <p>
+              Mahasiswa yang memenuhi syarat akademik dipersilakan meninjau daftar posisi yang tersedia pada halaman Lowongan Magang serta melengkapi dokumen administrasi sebelum batas waktu yang ditentukan.
+            </p>
+          </div>
+
+          <!-- Key Schedule Table -->
+          <div class="flex flex-col gap-3">
+            <h3 class="font-title text-title-md text-secondary">Jadwal Penting Pelaksanaan</h3>
+            <div class="border border-outline-variant rounded-md overflow-hidden">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-surface-variant border-b border-outline-variant">
+                  <tr>
+                    <th class="px-4 py-2.5 text-label-md text-secondary">Tahapan</th>
+                    <th class="px-4 py-2.5 text-label-md text-secondary">Tanggal</th>
+                  </tr>
+                </thead>
+                <tbody id="detail-schedule" class="divide-y divide-outline-variant text-body-md">
+                  <tr>
+                    <td class="px-4 py-2.5 text-on-surface">Pendaftaran &amp; Unggah Berkas</td>
+                    <td class="px-4 py-2.5 text-on-surface-variant tabular-nums">25 Mei – 15 Juni 2026</td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-2.5 text-on-surface">Seleksi &amp; Wawancara Perusahaan Mitra</td>
+                    <td class="px-4 py-2.5 text-on-surface-variant tabular-nums">18 – 30 Juni 2026</td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-2.5 text-on-surface">Pengumuman Penempatan Final</td>
+                    <td class="px-4 py-2.5 text-on-surface-variant tabular-nums">06 Juli 2026</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Requirements / Notes -->
+          <div class="bg-surface-variant border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-2.5">
+            <h3 class="font-title text-title-md text-secondary">Ketentuan &amp; Persyaratan</h3>
+            <ul id="detail-notes" class="flex flex-col gap-2 text-body-md text-on-surface-variant">
+              <li class="flex items-start gap-2">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-primary shrink-0 mt-1" aria-hidden="true"></i>
+                <span>Mahasiswa aktif dengan IPK minimal 2,75 dan telah menyelesaikan seluruh mata kuliah praktikum dasar.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-primary shrink-0 mt-1" aria-hidden="true"></i>
+                <span>Melampirkan CV terbaru, transkrip nilai sementara, dan tautan portofolio proyek laboratorium.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pt-4 border-t border-outline-variant flex items-center justify-between">
+            <span class="text-body-sm text-on-surface-variant">Lampiran: Panduan_Magang_Industri_2026.pdf (1,4 MB)</span>
+            <a id="detail-cta" href="../lowongan-magang/LowonganMagang.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-2 rounded bg-primary text-on-primary px-5 py-2.5 text-label-lg hover:bg-secondary transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Buka Lowongan Magang</span>
+              <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="kontak" class="bg-secondary text-on-secondary border-t border-outline">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-section grid grid-cols-12 gap-gutter-xl">
+      <div class="col-span-5 flex flex-col gap-4">
+        <div class="flex items-center gap-3">
+          <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="40" height="40" rx="6" fill="#A6192E"></rect>
+            <path d="M20 7L31 12.5V21C31 27.6 26.2 32.8 20 34.5C13.8 32.8 9 27.6 9 21V12.5L20 7Z" stroke="#FFFFFF" stroke-width="2"></path>
+            <path d="M15 20L18.5 23.5L25.5 16.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <div>
+            <span class="font-headline text-title-lg text-on-secondary block">Politeknik Cipta Teknologi</span>
+            <span class="font-body text-body-sm text-secondary-container">Membangun Generasi Kompeten dan Siap Industri</span>
+          </div>
+        </div>
+        <p class="font-body text-body-md text-secondary-container max-w-md">
+          Jl. Teknologi Raya No. 88, Kawasan Pendidikan Terpadu, Jakarta Selatan 12540, Indonesia.
+        </p>
+        <div class="flex flex-col gap-1.5 text-body-sm text-secondary-container">
+          <span>Telepon: (021) 5890-4412</span>
+          <span>Email: info@politeknikciptateknologi.ac.id</span>
+          <span>Jam Layanan: Senin–Jumat, 08.00–16.00 WIB</span>
+        </div>
+      </div>
+
+      <div class="col-span-3 flex flex-col gap-3">
+        <h3 class="font-title text-title-md text-on-secondary">Navigasi Utama</h3>
+        <ul class="flex flex-col gap-2 text-body-md text-secondary-container">
+          <li><a href="../beranda/Beranda.html" class="hover:text-on-secondary hover:underline">Beranda</a></li>
+          <li><a href="../profil-institusi/ProfilInstitusi.html" class="hover:text-on-secondary hover:underline">Profil Institusi</a></li>
+          <li><a href="../program-studi/ProgramStudi.html" class="hover:text-on-secondary hover:underline">Program Studi</a></li>
+          <li><a href="../beranda/Beranda.html#fasilitas" class="hover:text-on-secondary hover:underline">Fasilitas Kampus</a></li>
+        </ul>
+      </div>
+
+      <div class="col-span-4 flex flex-col gap-3">
+        <h3 class="font-title text-title-md text-on-secondary">Kemitraan &amp; Informasi</h3>
+        <ul class="flex flex-col gap-2 text-body-md text-secondary-container">
+          <li><a href="../mitra-industri/MitraIndustri.html" class="hover:text-on-secondary hover:underline">Direktori Mitra Industri</a></li>
+          <li><a href="../lowongan-magang/LowonganMagang.html" class="hover:text-on-secondary hover:underline">Lowongan Magang Terbaru</a></li>
+          <li><a href="../berita/Berita.html" class="hover:text-on-secondary hover:underline">Berita dan Pengumuman</a></li>
+          <li><a href="#portal-admin" class="hover:text-on-secondary hover:underline">Login Administrator</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between text-body-sm text-secondary-container">
+        <span>© 2026 Politeknik Cipta Teknologi. Seluruh hak cipta dilindungi.</span>
+        <span>Portal Resmi Pendidikan Vokasi &amp; Kemitraan Industri</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const catButtons = Array.from(document.querySelectorAll('.cat-btn'));
+      const items = Array.from(document.querySelectorAll('.ann-item'));
+      const countEl = document.getElementById('pengumuman-count');
+
+      catButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+          catButtons.forEach((b) => {
+            b.className = 'cat-btn rounded border border-outline-variant bg-surface text-on-surface px-3.5 py-2 text-label-md hover:border-primary hover:text-primary transition-colors duration-state-change';
+          });
+          btn.className = 'cat-btn rounded bg-primary text-on-primary px-3.5 py-2 text-label-md';
+
+          let visible = 0;
+          items.forEach((item) => {
+            const show = filter === 'all' || item.getAttribute('data-category') === filter;
+            item.hidden = !show;
+            if (show) visible += 1;
+          });
+          countEl.textContent = visible + ' pengumuman resmi';
+        });
+      });
+
+      items.forEach((item) => {
+        item.addEventListener('click', () => {
+          items.forEach((el) => {
+            el.classList.remove('border-2', 'border-primary', 'shadow-sm');
+            el.classList.add('border', 'border-outline-variant');
+          });
+          item.classList.remove('border', 'border-outline-variant');
+          item.classList.add('border-2', 'border-primary', 'shadow-sm');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

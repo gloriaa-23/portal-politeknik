@@ -1,0 +1,730 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mitra Industri — Portal Politeknik Cipta Teknologi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'corporate-red': '#A6192E',
+        'dark-maroon': '#590D19',
+        'crimson-red': '#C8102E',
+        'primary': '#A6192E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEC',
+        'on-primary-container': '#400009',
+        'secondary': '#590D19',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFDADA',
+        'on-secondary-container': '#40000B',
+        'accent': '#C8102E',
+        'on-accent': '#FFFFFF',
+        'background': '#F5F6F8',
+        'on-background': '#18181B',
+        'surface': '#FFFFFF',
+        'on-surface': '#18181B',
+        'surface-variant': '#F5F6F8',
+        'on-surface-variant': '#52525B',
+        'outline': '#71717A',
+        'outline-variant': '#E4E4E7',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Information Bar -->
+  <div class="bg-secondary text-on-secondary border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-2 flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-lg">
+        <span class="inline-flex items-center gap-1.5 text-body-sm">
+          <i data-lucide="phone" class="w-3.5 h-3.5" aria-hidden="true"></i>
+          <span class="tabular-nums">(021) 5890-4412</span>
+        </span>
+        <span class="inline-flex items-center gap-1.5 text-body-sm">
+          <i data-lucide="mail" class="w-3.5 h-3.5" aria-hidden="true"></i>
+          <span>info@politeknikciptateknologi.ac.id</span>
+        </span>
+        <span class="inline-flex items-center gap-1.5 text-body-sm">
+          <i data-lucide="clock" class="w-3.5 h-3.5" aria-hidden="true"></i>
+          <span>Senin–Jumat, 08.00–16.00 WIB</span>
+        </span>
+      </div>
+      <div class="flex items-center gap-gutter-md">
+        <a href="#portal-admin" class="inline-flex items-center gap-1.5 text-label-md text-on-secondary hover:underline">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5" aria-hidden="true"></i>
+          <span>Portal Administrator</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="bg-surface border-b border-outline-variant sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-3.5 flex items-center justify-between gap-gutter-lg">
+      <!-- Institutional Logo -->
+      <a href="../beranda/Beranda.html" class="flex items-center gap-3 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="40" height="40" rx="6" fill="#A6192E"></rect>
+          <path d="M20 7L31 12.5V21C31 27.6 26.2 32.8 20 34.5C13.8 32.8 9 27.6 9 21V12.5L20 7Z" stroke="#FFFFFF" stroke-width="2"></path>
+          <path d="M15 20L18.5 23.5L25.5 16.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-secondary leading-tight">Politeknik Cipta Teknologi</span>
+          <span class="font-body text-label-sm text-on-surface-variant">Pendidikan Vokasi &amp; Kemitraan Industri</span>
+        </div>
+      </a>
+
+      <!-- Primary Navigation -->
+      <nav aria-label="Navigasi Utama" class="flex items-center gap-5">
+        <a href="../beranda/Beranda.html" class="text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Beranda</a>
+        <a href="../beranda/Beranda.html#sambutan" class="text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Profil</a>
+        <a href="../beranda/Beranda.html#program-studi" class="text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Program Studi</a>
+        <a href="#mitra-industri" class="text-label-lg text-primary border-b-2 border-primary py-1" aria-current="page">Mitra Industri</a>
+        <a href="../beranda/Beranda.html#lowongan-magang" class="text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Lowongan Magang</a>
+        <a href="../beranda/Beranda.html#berita-pengumuman" class="text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Berita &amp; Pengumuman</a>
+        <a href="../beranda/Beranda.html#fasilitas" class="text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Fasilitas</a>
+        <a href="#kontak" class="text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="mitra-industri" class="flex-1 bg-background">
+
+    <!-- Page Header, Breadcrumb & Partnership Statistics -->
+    <section class="bg-surface border-b border-outline-variant py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-lg">
+        <!-- Breadcrumb Navigation -->
+        <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+          <a href="../beranda/Beranda.html" class="hover:text-primary transition-colors duration-state-change">Beranda</a>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-outline" aria-hidden="true"></i>
+          <span class="text-on-surface font-medium" aria-current="page">Mitra Industri</span>
+        </nav>
+
+        <div class="grid grid-cols-12 gap-gutter-xl items-end">
+          <div class="col-span-8 flex flex-col gap-3">
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-secondary">Mitra Industri</h1>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty max-w-3xl">
+              Politeknik Cipta Teknologi membangun kemitraan strategis dengan perusahaan teknologi, manufaktur, energi, serta kantor akuntan publik untuk menyelaraskan kurikulum vokasi, menghadirkan dosen praktisi, dan menyalurkan mahasiswa ke program magang bersertifikat.
+            </p>
+          </div>
+          <div class="col-span-4 flex justify-end">
+            <a href="#daftar-mitra" class="inline-flex items-center gap-2 rounded bg-primary text-on-primary px-5 py-2.5 text-label-lg hover:bg-secondary transition-colors duration-state-change">
+              <i data-lucide="briefcase" class="w-4 h-4" aria-hidden="true"></i>
+              <span>Lihat Lowongan Magang Mitra</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Partnership Statistics -->
+        <div class="grid grid-cols-4 gap-gutter-lg pt-2">
+          <div class="bg-surface-variant border border-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md">
+            <div class="w-11 h-11 rounded bg-primary-container text-primary flex items-center justify-center shrink-0">
+              <i data-lucide="building-2" class="w-5 h-5" aria-hidden="true"></i>
+            </div>
+            <div>
+              <span class="font-display text-headline-sm text-secondary tabular-nums block">48</span>
+              <span class="font-body text-body-sm text-on-surface-variant">Perusahaan Mitra Aktif</span>
+            </div>
+          </div>
+
+          <div class="bg-surface-variant border border-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md">
+            <div class="w-11 h-11 rounded bg-primary-container text-primary flex items-center justify-center shrink-0">
+              <i data-lucide="layers" class="w-5 h-5" aria-hidden="true"></i>
+            </div>
+            <div>
+              <span class="font-display text-headline-sm text-secondary tabular-nums block">6</span>
+              <span class="font-body text-body-sm text-on-surface-variant">Sektor Industri Utama</span>
+            </div>
+          </div>
+
+          <div class="bg-surface-variant border border-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md">
+            <div class="w-11 h-11 rounded bg-primary-container text-primary flex items-center justify-center shrink-0">
+              <i data-lucide="graduation-cap" class="w-5 h-5" aria-hidden="true"></i>
+            </div>
+            <div>
+              <span class="font-display text-headline-sm text-secondary tabular-nums block">320+</span>
+              <span class="font-body text-body-sm text-on-surface-variant">Mahasiswa Magang / Tahun</span>
+            </div>
+          </div>
+
+          <div class="bg-surface-variant border border-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md">
+            <div class="w-11 h-11 rounded bg-primary-container text-primary flex items-center justify-center shrink-0">
+              <i data-lucide="handshake" class="w-5 h-5" aria-hidden="true"></i>
+            </div>
+            <div>
+              <span class="font-display text-headline-sm text-secondary tabular-nums block">18</span>
+              <span class="font-body text-body-sm text-on-surface-variant">Kurikulum Bersama Industri</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search, Filter & Partner Directory -->
+    <section id="daftar-mitra" class="py-section">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+
+        <!-- Search Bar & Industry Category Filter -->
+        <div class="bg-surface border border-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <div class="grid grid-cols-12 gap-gutter-md items-end">
+            <!-- Search Input -->
+            <div class="col-span-6">
+              <label data-component-id="input-field-search" data-component-type="input-field" data-component-variant="search" class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="text-label-md text-on-surface">Cari Perusahaan Mitra</span>
+                <div class="relative flex items-center">
+                  <span aria-hidden="true" class="absolute left-3.5 text-on-surface-variant pointer-events-none">
+                    <i data-lucide="search" class="w-4 h-4"></i>
+                  </span>
+                  <input id="partner-search" type="search" placeholder="Cari nama perusahaan, bidang, atau kota..." class="w-full rounded border border-outline-variant bg-surface pl-10 pr-3.5 py-2.5 text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary">
+                </div>
+              </label>
+            </div>
+
+            <!-- Industry Category Select -->
+            <div class="col-span-4">
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="text-label-md text-on-surface">Kategori Industri</span>
+                <select id="partner-category" class="w-full rounded border border-outline-variant bg-surface px-3.5 py-2.5 text-body-md text-on-surface focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary">
+                  <option value="all">Semua Kategori Industri</option>
+                  <option value="Teknologi Informasi">Teknologi Informasi</option>
+                  <option value="Manufaktur &amp; Otomasi">Manufaktur &amp; Otomasi</option>
+                  <option value="Energi &amp; Kelistrikan">Energi &amp; Kelistrikan</option>
+                  <option value="Akuntansi &amp; Audit">Akuntansi &amp; Audit</option>
+                  <option value="Telekomunikasi">Telekomunikasi</option>
+                  <option value="Logistik &amp; Rantai Pasok">Logistik &amp; Rantai Pasok</option>
+                </select>
+              </label>
+            </div>
+
+            <!-- Reset Button -->
+            <div class="col-span-2">
+              <button id="reset-filter" type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-2 rounded border border-outline-variant bg-surface text-on-surface px-4 py-2.5 hover:bg-surface-variant transition-colors duration-state-change">
+                <i data-lucide="rotate-ccw" class="w-4 h-4" aria-hidden="true"></i>
+                <span data-design-text-token="label-lg" class="text-label-lg">Reset</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-2 border-t border-outline-variant">
+            <span id="result-count" class="text-body-sm text-on-surface-variant">Menampilkan 9 dari 48 perusahaan mitra industri</span>
+            <span class="text-body-sm text-on-surface-variant">Diurutkan berdasarkan kemitraan terbaru</span>
+          </div>
+        </div>
+
+        <!-- Company Cards Grid (3x3) -->
+        <div id="partner-grid" class="grid grid-cols-3 gap-gutter-lg items-stretch">
+
+          <!-- Partner 1 -->
+          <article data-category="Teknologi Informasi" data-search="pt nusantara cloud indonesia jakarta selatan teknologi informasi" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="partner-card bg-surface border border-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-4 h-full">
+            <div>
+              <header class="flex items-start gap-3.5 mb-3">
+                <div class="w-12 h-12 rounded bg-primary-container text-primary flex items-center justify-center shrink-0 border border-outline-variant">
+                  <i data-lucide="cloud" class="w-6 h-6" aria-hidden="true"></i>
+                </div>
+                <div class="min-w-0">
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-secondary leading-snug">PT Nusantara Cloud Indonesia</h2>
+                  <div class="flex items-center gap-1.5 text-body-sm text-on-surface-variant mt-1">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-primary shrink-0" aria-hidden="true"></i>
+                    <span>Jakarta Selatan</span>
+                  </div>
+                </div>
+              </header>
+              <div class="flex items-center gap-2 mb-3">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-surface-variant text-on-surface-variant text-label-sm border border-outline-variant">Teknologi Informasi</span>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-success-container text-on-success-container text-label-sm tabular-nums">4 Lowongan</span>
+              </div>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+                Mitra strategis pengembangan kompetensi komputasi awan, arsitektur backend, dan penyaluran magang mahasiswa D3 Teknik Informatika serta D4 TRPL.
+              </p>
+            </div>
+            <footer class="pt-4 border-t border-outline-variant flex items-center justify-between">
+              <span class="text-label-sm text-on-surface-variant">Mitra sejak 2021</span>
+              <a href="https://nusantaracloud.co.id" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-label-md text-primary hover:text-secondary transition-colors duration-state-change">
+                <span>Kunjungi Situs</span>
+                <i data-lucide="external-link" class="w-4 h-4" aria-hidden="true"></i>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Partner 2 -->
+          <article data-category="Manufaktur &amp; Otomasi" data-search="pt manufaktur presisi cikarang bekasi manufaktur otomasi" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="partner-card bg-surface border border-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-4 h-full">
+            <div>
+              <header class="flex items-start gap-3.5 mb-3">
+                <div class="w-12 h-12 rounded bg-primary-container text-primary flex items-center justify-center shrink-0 border border-outline-variant">
+                  <i data-lucide="factory" class="w-6 h-6" aria-hidden="true"></i>
+                </div>
+                <div class="min-w-0">
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-secondary leading-snug">PT Manufaktur Presisi</h2>
+                  <div class="flex items-center gap-1.5 text-body-sm text-on-surface-variant mt-1">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-primary shrink-0" aria-hidden="true"></i>
+                    <span>Cikarang, Bekasi</span>
+                  </div>
+                </div>
+              </header>
+              <div class="flex items-center gap-2 mb-3">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-surface-variant text-on-surface-variant text-label-sm border border-outline-variant">Manufaktur &amp; Otomasi</span>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-success-container text-on-success-container text-label-sm tabular-nums">3 Lowongan</span>
+              </div>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+                Kolaborasi penyusunan modul pemesinan CNC presisi, sistem kendali PLC, dan penempatan magang industri bagi mahasiswa Teknik Mesin dan Elektro.
+              </p>
+            </div>
+            <footer class="pt-4 border-t border-outline-variant flex items-center justify-between">
+              <span class="text-label-sm text-on-surface-variant">Mitra sejak 2020</span>
+              <a href="https://manufakturpresisi.co.id" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-label-md text-primary hover:text-secondary transition-colors duration-state-change">
+                <span>Kunjungi Situs</span>
+                <i data-lucide="external-link" class="w-4 h-4" aria-hidden="true"></i>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Partner 3 -->
+          <article data-category="Energi &amp; Kelistrikan" data-search="pt daya energi prima bandung energi kelistrikan" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="partner-card bg-surface border border-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-4 h-full">
+            <div>
+              <header class="flex items-start gap-3.5 mb-3">
+                <div class="w-12 h-12 rounded bg-primary-container text-primary flex items-center justify-center shrink-0 border border-outline-variant">
+                  <i data-lucide="zap" class="w-6 h-6" aria-hidden="true"></i>
+                </div>
+                <div class="min-w-0">
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-secondary leading-snug">PT Daya Energi Prima</h2>
+                  <div class="flex items-center gap-1.5 text-body-sm text-on-surface-variant mt-1">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-primary shrink-0" aria-hidden="true"></i>
+                    <span>Bandung, Jawa Barat</span>
+                  </div>
+                </div>
+              </header>
+              <div class="flex items-center gap-2 mb-3">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-surface-variant text-on-surface-variant text-label-sm border border-outline-variant">Energi &amp; Kelistrikan</span>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-success-container text-on-success-container text-label-sm tabular-nums">2 Lowongan</span>
+              </div>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+                Kemitraan penelitian terapan efisiensi energi gedung, instalasi panel distribusi daya, serta program magang teknik tenaga listrik terbarukan.
+              </p>
+            </div>
+            <footer class="pt-4 border-t border-outline-variant flex items-center justify-between">
+              <span class="text-label-sm text-on-surface-variant">Mitra sejak 2022</span>
+              <a href="https://dayaenergiprima.co.id" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-label-md text-primary hover:text-secondary transition-colors duration-state-change">
+                <span>Kunjungi Situs</span>
+                <i data-lucide="external-link" class="w-4 h-4" aria-hidden="true"></i>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Partner 4 -->
+          <article data-category="Akuntansi &amp; Audit" data-search="kap finansia mandiri surabaya akuntansi audit" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="partner-card bg-surface border border-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-4 h-full">
+            <div>
+              <header class="flex items-start gap-3.5 mb-3">
+                <div class="w-12 h-12 rounded bg-primary-container text-primary flex items-center justify-center shrink-0 border border-outline-variant">
+                  <i data-lucide="landmark" class="w-6 h-6" aria-hidden="true"></i>
+                </div>
+                <div class="min-w-0">
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-secondary leading-snug">KAP Finansia Mandiri</h2>
+                  <div class="flex items-center gap-1.5 text-body-sm text-on-surface-variant mt-1">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-primary shrink-0" aria-hidden="true"></i>
+                    <span>Surabaya, Jawa Timur</span>
+                  </div>
+                </div>
+              </header>
+              <div class="flex items-center gap-2 mb-3">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-surface-variant text-on-surface-variant text-label-sm border border-outline-variant">Akuntansi &amp; Audit</span>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-surface-variant text-on-surface-variant text-label-sm">0 Lowongan Aktif</span>
+              </div>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+                Menyelenggarakan program magang audit laporan keuangan, kepatuhan perpajakan korporat, dan pelatihan perangkat lunak akuntansi bagi mahasiswa D3 Akuntansi.
+              </p>
+            </div>
+            <footer class="pt-4 border-t border-outline-variant flex items-center justify-between">
+              <span class="text-label-sm text-on-surface-variant">Mitra sejak 2021</span>
+              <a href="https://finansiamandiri.co.id" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-label-md text-primary hover:text-secondary transition-colors duration-state-change">
+                <span>Kunjungi Situs</span>
+                <i data-lucide="external-link" class="w-4 h-4" aria-hidden="true"></i>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Partner 5 -->
+          <article data-category="Telekomunikasi" data-search="pt sinar telekomunikasi nusantara jakarta pusat telekomunikasi" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="partner-card bg-surface border border-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-4 h-full">
+            <div>
+              <header class="flex items-start gap-3.5 mb-3">
+                <div class="w-12 h-12 rounded bg-primary-container text-primary flex items-center justify-center shrink-0 border border-outline-variant">
+                  <i data-lucide="radio-tower" class="w-6 h-6" aria-hidden="true"></i>
+                </div>
+                <div class="min-w-0">
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-secondary leading-snug">PT Sinar Telekomunikasi</h2>
+                  <div class="flex items-center gap-1.5 text-body-sm text-on-surface-variant mt-1">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-primary shrink-0" aria-hidden="true"></i>
+                    <span>Jakarta Pusat</span>
+                  </div>
+                </div>
+              </header>
+              <div class="flex items-center gap-2 mb-3">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-surface-variant text-on-surface-variant text-label-sm border border-outline-variant">Telekomunikasi</span>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-success-container text-on-success-container text-label-sm tabular-nums">5 Lowongan</span>
+              </div>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+                Mendukung sertifikasi jaringan serat optik, pengelolaan pusat operasi jaringan (NOC), serta penyerapan lulusan D3 Teknik Elektro dan Informatika.
+              </p>
+            </div>
+            <footer class="pt-4 border-t border-outline-variant flex items-center justify-between">
+              <span class="text-label-sm text-on-surface-variant">Mitra sejak 2019</span>
+              <a href="https://sinartel.co.id" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-label-md text-primary hover:text-secondary transition-colors duration-state-change">
+                <span>Kunjungi Situs</span>
+                <i data-lucide="external-link" class="w-4 h-4" aria-hidden="true"></i>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Partner 6 -->
+          <article data-category="Teknologi Informasi" data-search="pt inovasi sistem cerdas tangerang banten teknologi informasi" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="partner-card bg-surface border border-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-4 h-full">
+            <div>
+              <header class="flex items-start gap-3.5 mb-3">
+                <div class="w-12 h-12 rounded bg-primary-container text-primary flex items-center justify-center shrink-0 border border-outline-variant">
+                  <i data-lucide="cpu" class="w-6 h-6" aria-hidden="true"></i>
+                </div>
+                <div class="min-w-0">
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-secondary leading-snug">PT Inovasi Sistem Cerdas</h2>
+                  <div class="flex items-center gap-1.5 text-body-sm text-on-surface-variant mt-1">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-primary shrink-0" aria-hidden="true"></i>
+                    <span>BSD City, Tangerang</span>
+                  </div>
+                </div>
+              </header>
+              <div class="flex items-center gap-2 mb-3">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-surface-variant text-on-surface-variant text-label-sm border border-outline-variant">Teknologi Informasi</span>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-success-container text-on-success-container text-label-sm tabular-nums">3 Lowongan</span>
+              </div>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+                Menghadirkan dosen praktisi keamanan siber, pengujian perangkat lunak otomatis, dan proyek akhir industri bagi mahasiswa Sarjana Terapan TRPL.
+              </p>
+            </div>
+            <footer class="pt-4 border-t border-outline-variant flex items-center justify-between">
+              <span class="text-label-sm text-on-surface-variant">Mitra sejak 2023</span>
+              <a href="https://inovasisistem.co.id" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-label-md text-primary hover:text-secondary transition-colors duration-state-change">
+                <span>Kunjungi Situs</span>
+                <i data-lucide="external-link" class="w-4 h-4" aria-hidden="true"></i>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Partner 7 -->
+          <article data-category="Logistik &amp; Rantai Pasok" data-search="pt karya logistik terpadu jakarta utara logistik rantai pasok" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="partner-card bg-surface border border-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-4 h-full">
+            <div>
+              <header class="flex items-start gap-3.5 mb-3">
+                <div class="w-12 h-12 rounded bg-primary-container text-primary flex items-center justify-center shrink-0 border border-outline-variant">
+                  <i data-lucide="truck" class="w-6 h-6" aria-hidden="true"></i>
+                </div>
+                <div class="min-w-0">
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-secondary leading-snug">PT Karya Logistik Terpadu</h2>
+                  <div class="flex items-center gap-1.5 text-body-sm text-on-surface-variant mt-1">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-primary shrink-0" aria-hidden="true"></i>
+                    <span>Jakarta Utara</span>
+                  </div>
+                </div>
+              </header>
+              <div class="flex items-center gap-2 mb-3">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-surface-variant text-on-surface-variant text-label-sm border border-outline-variant">Logistik &amp; Rantai Pasok</span>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-success-container text-on-success-container text-label-sm tabular-nums">2 Lowongan</span>
+              </div>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+                Kemitraan digitalisasi sistem manajemen pergudangan, pelacakan armada berbasis IoT, serta magang akuntansi operasional rantai pasok.
+              </p>
+            </div>
+            <footer class="pt-4 border-t border-outline-variant flex items-center justify-between">
+              <span class="text-label-sm text-on-surface-variant">Mitra sejak 2022</span>
+              <a href="https://karyalogistik.co.id" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-label-md text-primary hover:text-secondary transition-colors duration-state-change">
+                <span>Kunjungi Situs</span>
+                <i data-lucide="external-link" class="w-4 h-4" aria-hidden="true"></i>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Partner 8 -->
+          <article data-category="Manufaktur &amp; Otomasi" data-search="pt baja karya mandiri karawang jawa barat manufaktur otomasi" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="partner-card bg-surface border border-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-4 h-full">
+            <div>
+              <header class="flex items-start gap-3.5 mb-3">
+                <div class="w-12 h-12 rounded bg-primary-container text-primary flex items-center justify-center shrink-0 border border-outline-variant">
+                  <i data-lucide="wrench" class="w-6 h-6" aria-hidden="true"></i>
+                </div>
+                <div class="min-w-0">
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-secondary leading-snug">PT Baja Karya Mandiri</h2>
+                  <div class="flex items-center gap-1.5 text-body-sm text-on-surface-variant mt-1">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-primary shrink-0" aria-hidden="true"></i>
+                    <span>Karawang, Jawa Barat</span>
+                  </div>
+                </div>
+              </header>
+              <div class="flex items-center gap-2 mb-3">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-surface-variant text-on-surface-variant text-label-sm border border-outline-variant">Manufaktur &amp; Otomasi</span>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-success-container text-on-success-container text-label-sm tabular-nums">2 Lowongan</span>
+              </div>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+                Menyediakan fasilitas praktik kerja lapangan pada lini produksi baja otomotif, inspeksi mutu material, dan pemeliharaan mesin berat.
+              </p>
+            </div>
+            <footer class="pt-4 border-t border-outline-variant flex items-center justify-between">
+              <span class="text-label-sm text-on-surface-variant">Mitra sejak 2020</span>
+              <a href="https://bajakaryamandiri.co.id" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-label-md text-primary hover:text-secondary transition-colors duration-state-change">
+                <span>Kunjungi Situs</span>
+                <i data-lucide="external-link" class="w-4 h-4" aria-hidden="true"></i>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Partner 9 -->
+          <article data-category="Akuntansi &amp; Audit" data-search="pt sentosa finansial digital semarang akuntansi audit" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="partner-card bg-surface border border-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-4 h-full">
+            <div>
+              <header class="flex items-start gap-3.5 mb-3">
+                <div class="w-12 h-12 rounded bg-primary-container text-primary flex items-center justify-center shrink-0 border border-outline-variant">
+                  <i data-lucide="bar-chart-3" class="w-6 h-6" aria-hidden="true"></i>
+                </div>
+                <div class="min-w-0">
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-secondary leading-snug">PT Sentosa Finansial Digital</h2>
+                  <div class="flex items-center gap-1.5 text-body-sm text-on-surface-variant mt-1">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-primary shrink-0" aria-hidden="true"></i>
+                    <span>Semarang, Jawa Tengah</span>
+                  </div>
+                </div>
+              </header>
+              <div class="flex items-center gap-2 mb-3">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-surface-variant text-on-surface-variant text-label-sm border border-outline-variant">Akuntansi &amp; Audit</span>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-success-container text-on-success-container text-label-sm tabular-nums">1 Lowongan</span>
+              </div>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+                Program magang terstruktur pada sistem ERP keuangan, pelaporan pajak elektronik, serta analisis data transaksi bagi mahasiswa Akuntansi dan TI.
+              </p>
+            </div>
+            <footer class="pt-4 border-t border-outline-variant flex items-center justify-between">
+              <span class="text-label-sm text-on-surface-variant">Mitra sejak 2024</span>
+              <a href="https://sentosafinansial.co.id" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-label-md text-primary hover:text-secondary transition-colors duration-state-change">
+                <span>Kunjungi Situs</span>
+                <i data-lucide="external-link" class="w-4 h-4" aria-hidden="true"></i>
+              </a>
+            </footer>
+          </article>
+
+        </div>
+
+        <!-- Empty State (Hidden by default, shown when search/filter yields 0) -->
+        <div id="empty-state" hidden class="bg-surface border border-outline-variant rounded-md p-section text-center flex flex-col items-center gap-3">
+          <div class="w-12 h-12 rounded-full bg-primary-container text-primary flex items-center justify-center">
+            <i data-lucide="search-x" class="w-6 h-6" aria-hidden="true"></i>
+          </div>
+          <h3 class="font-title text-title-lg text-secondary">Mitra Industri Tidak Ditemukan</h3>
+          <p class="font-body text-body-md text-on-surface-variant max-w-md">
+            Belum ada perusahaan mitra yang sesuai dengan kata kunci atau kategori industri yang Anda pilih.
+          </p>
+          <button id="empty-reset" type="button" class="mt-2 inline-flex items-center justify-center rounded bg-primary text-on-primary px-5 py-2 text-label-lg hover:bg-secondary transition-colors duration-state-change">
+            Reset Pencarian &amp; Filter
+          </button>
+        </div>
+
+        <!-- Pagination -->
+        <nav aria-label="Navigasi Halaman Mitra Industri" class="bg-surface border border-outline-variant rounded-md px-gutter-lg py-gutter-md flex items-center justify-between">
+          <span class="text-body-sm text-on-surface-variant tabular-nums">Halaman 1 dari 6 (Total 48 mitra)</span>
+          <div class="flex items-center gap-2">
+            <button type="button" disabled class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-outline-variant bg-surface-variant text-on-surface-variant text-label-md cursor-not-allowed opacity-70">
+              <i data-lucide="chevron-left" class="w-4 h-4" aria-hidden="true"></i>
+              <span>Sebelumnya</span>
+            </button>
+            <button type="button" aria-current="page" class="w-9 h-9 rounded bg-primary text-on-primary text-label-md tabular-nums">1</button>
+            <button type="button" class="w-9 h-9 rounded border border-outline-variant bg-surface text-on-surface text-label-md hover:bg-surface-variant tabular-nums">2</button>
+            <button type="button" class="w-9 h-9 rounded border border-outline-variant bg-surface text-on-surface text-label-md hover:bg-surface-variant tabular-nums">3</button>
+            <span class="px-2 text-body-sm text-on-surface-variant">...</span>
+            <button type="button" class="w-9 h-9 rounded border border-outline-variant bg-surface text-on-surface text-label-md hover:bg-surface-variant tabular-nums">6</button>
+            <button type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-outline-variant bg-surface text-on-surface text-label-md hover:bg-surface-variant">
+              <span>Berikutnya</span>
+              <i data-lucide="chevron-right" class="w-4 h-4" aria-hidden="true"></i>
+            </button>
+          </div>
+        </nav>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="kontak" class="bg-secondary text-on-secondary border-t border-outline">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-section grid grid-cols-12 gap-gutter-xl">
+      <div class="col-span-5 flex flex-col gap-4">
+        <div class="flex items-center gap-3">
+          <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="40" height="40" rx="6" fill="#A6192E"></rect>
+            <path d="M20 7L31 12.5V21C31 27.6 26.2 32.8 20 34.5C13.8 32.8 9 27.6 9 21V12.5L20 7Z" stroke="#FFFFFF" stroke-width="2"></path>
+            <path d="M15 20L18.5 23.5L25.5 16.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <div>
+            <span class="font-headline text-title-lg text-on-secondary block">Politeknik Cipta Teknologi</span>
+            <span class="font-body text-body-sm text-secondary-container">Membangun Generasi Kompeten dan Siap Industri</span>
+          </div>
+        </div>
+        <p class="font-body text-body-md text-secondary-container max-w-md">
+          Jl. Teknologi Raya No. 88, Kawasan Pendidikan Terpadu, Jakarta Selatan 12540, Indonesia.
+        </p>
+        <div class="flex flex-col gap-1.5 text-body-sm text-secondary-container">
+          <span>Telepon: (021) 5890-4412</span>
+          <span>Email: info@politeknikciptateknologi.ac.id</span>
+          <span>Jam Layanan: Senin–Jumat, 08.00–16.00 WIB</span>
+        </div>
+      </div>
+
+      <div class="col-span-3 flex flex-col gap-3">
+        <h3 class="font-title text-title-md text-on-secondary">Navigasi Utama</h3>
+        <ul class="flex flex-col gap-2 text-body-md text-secondary-container">
+          <li><a href="../beranda/Beranda.html" class="hover:text-on-secondary hover:underline">Beranda</a></li>
+          <li><a href="../beranda/Beranda.html#sambutan" class="hover:text-on-secondary hover:underline">Profil Institusi</a></li>
+          <li><a href="../beranda/Beranda.html#program-studi" class="hover:text-on-secondary hover:underline">Program Studi</a></li>
+          <li><a href="../beranda/Beranda.html#fasilitas" class="hover:text-on-secondary hover:underline">Fasilitas Kampus</a></li>
+        </ul>
+      </div>
+
+      <div class="col-span-4 flex flex-col gap-3">
+        <h3 class="font-title text-title-md text-on-secondary">Kemitraan &amp; Informasi</h3>
+        <ul class="flex flex-col gap-2 text-body-md text-secondary-container">
+          <li><a href="#mitra-industri" class="hover:text-on-secondary hover:underline">Direktori Mitra Industri</a></li>
+          <li><a href="../beranda/Beranda.html#lowongan-magang" class="hover:text-on-secondary hover:underline">Lowongan Magang Terbaru</a></li>
+          <li><a href="../beranda/Beranda.html#berita-pengumuman" class="hover:text-on-secondary hover:underline">Berita dan Pengumuman</a></li>
+          <li><a href="#portal-admin" class="hover:text-on-secondary hover:underline">Login Administrator</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between text-body-sm text-secondary-container">
+        <span>© 2026 Politeknik Cipta Teknologi. Seluruh hak cipta dilindungi.</span>
+        <span>Portal Resmi Pendidikan Vokasi &amp; Kemitraan Industri</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const searchInput = document.getElementById('partner-search');
+      const categorySelect = document.getElementById('partner-category');
+      const resetBtn = document.getElementById('reset-filter');
+      const emptyResetBtn = document.getElementById('empty-reset');
+      const cards = Array.from(document.querySelectorAll('.partner-card'));
+      const emptyState = document.getElementById('empty-state');
+      const resultCount = document.getElementById('result-count');
+
+      function applyFilters() {
+        const query = (searchInput.value || '').trim().toLowerCase();
+        const category = categorySelect.value;
+        let visible = 0;
+
+        cards.forEach((card) => {
+          const cardCat = card.getAttribute('data-category') || '';
+          const cardSearch = (card.getAttribute('data-search') || '') + ' ' + card.textContent.toLowerCase();
+          const matchCategory = category === 'all' || cardCat === category;
+          const matchQuery = !query || cardSearch.includes(query);
+
+          if (matchCategory && matchQuery) {
+            card.hidden = false;
+            visible += 1;
+          } else {
+            card.hidden = true;
+          }
+        });
+
+        emptyState.hidden = visible > 0;
+        resultCount.textContent = visible === cards.length
+          ? 'Menampilkan 9 dari 48 perusahaan mitra industri'
+          : `Menampilkan ${visible} perusahaan mitra yang sesuai`;
+      }
+
+      function resetFilters() {
+        searchInput.value = '';
+        categorySelect.value = 'all';
+        applyFilters();
+      }
+
+      searchInput.addEventListener('input', applyFilters);
+      categorySelect.addEventListener('change', applyFilters);
+      resetBtn.addEventListener('click', resetFilters);
+      if (emptyResetBtn) emptyResetBtn.addEventListener('click', resetFilters);
+    })();
+  </script>
+
+
+
+</body></html>

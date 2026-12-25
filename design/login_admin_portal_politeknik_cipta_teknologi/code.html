@@ -1,0 +1,217 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Admin — Portal Politeknik Cipta Teknologi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'corporate-red': '#A6192E',
+        'dark-maroon': '#590D19',
+        'crimson-red': '#C8102E',
+        'primary': '#A6192E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEC',
+        'on-primary-container': '#400009',
+        'secondary': '#590D19',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFDADA',
+        'on-secondary-container': '#40000B',
+        'accent': '#C8102E',
+        'on-accent': '#FFFFFF',
+        'background': '#F5F6F8',
+        'on-background': '#18181B',
+        'surface': '#FFFFFF',
+        'on-surface': '#18181B',
+        'surface-variant': '#F5F6F8',
+        'on-surface-variant': '#52525B',
+        'outline': '#71717A',
+        'outline-variant': '#E4E4E7',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased min-h-[1024px] flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Accent Bar -->
+  <div class="bg-secondary text-on-secondary border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-2.5 flex items-center justify-between">
+      <span class="text-body-sm text-secondary-container">Portal Administrasi Resmi • Politeknik Cipta Teknologi</span>
+      <a href="../beranda/Beranda.html" class="inline-flex items-center gap-1.5 text-label-md text-on-secondary hover:underline">
+        <i data-lucide="arrow-left" class="w-4 h-4" aria-hidden="true"></i>
+        <span>Kembali ke Beranda</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Centered Login Card -->
+  <main class="flex-1 flex items-center justify-center px-gutter-lg py-section">
+    <div class="w-full max-w-md bg-surface border border-outline-variant rounded-lg shadow-sm p-gutter-xl flex flex-col gap-gutter-lg">
+
+      <!-- Institutional Logo & Heading -->
+      <div class="flex flex-col items-center text-center gap-3 pb-gutter-md border-b border-outline-variant">
+        <svg width="48" height="48" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="40" height="40" rx="6" fill="#A6192E"></rect>
+          <path d="M20 7L31 12.5V21C31 27.6 26.2 32.8 20 34.5C13.8 32.8 9 27.6 9 21V12.5L20 7Z" stroke="#FFFFFF" stroke-width="2"></path>
+          <path d="M15 20L18.5 23.5L25.5 16.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <div class="flex flex-col gap-1">
+          <span class="text-label-md text-primary uppercase tracking-wider">Politeknik Cipta Teknologi</span>
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-secondary">Login Administrator</h1>
+          <p class="font-body text-body-sm text-on-surface-variant text-pretty">
+            Masuk menggunakan akun pengelola resmi untuk mengakses panel manajemen portal akademik dan kemitraan industri.
+          </p>
+        </div>
+      </div>
+
+      <!-- Login Form -->
+      <form action="../admin-dashboard/DashboardAdmin.html" method="get" class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-1.5">
+          <label for="admin-email" class="text-label-md text-on-surface">Alamat Email</label>
+          <div class="relative">
+            <i data-lucide="mail" class="w-4 h-4 text-outline absolute left-3.5 top-1/2 -translate-y-1/2" aria-hidden="true"></i>
+            <input id="admin-email" type="email" value="admin@politeknikciptateknologi.ac.id" placeholder="nama@politeknikciptateknologi.ac.id" required class="w-full rounded border border-outline bg-surface pl-10 pr-4 py-2.5 text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary">
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-1.5">
+          <label for="admin-password" class="text-label-md text-on-surface">Kata Sandi</label>
+          <div class="relative">
+            <i data-lucide="lock" class="w-4 h-4 text-outline absolute left-3.5 top-1/2 -translate-y-1/2" aria-hidden="true"></i>
+            <input id="admin-password" type="password" value="PctAdmin2026!" placeholder="Masukkan kata sandi" required class="w-full rounded border border-outline bg-surface pl-10 pr-11 py-2.5 text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary">
+            <button id="toggle-password" type="button" aria-label="Tampilkan atau sembunyikan kata sandi" class="absolute right-3 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface p-1">
+              <i id="eye-icon" data-lucide="eye" class="w-4 h-4" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between pt-1">
+          <label class="inline-flex items-center gap-2 text-body-sm text-on-surface-variant cursor-pointer">
+            <input type="checkbox" checked class="rounded border-outline text-primary focus:ring-primary">
+            <span>Ingat saya di perangkat ini</span>
+          </label>
+          <span class="text-body-sm text-on-surface-variant">Bantuan IT: Ext. 105</span>
+        </div>
+
+        <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full mt-2 inline-flex items-center justify-center gap-2 rounded bg-primary text-on-primary px-5 py-3 text-label-lg hover:bg-secondary transition-colors duration-state-change">
+          <i data-lucide="log-in" class="w-4 h-4" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Masuk ke Dashboard</span>
+        </button>
+      </form>
+
+      <div class="pt-gutter-md border-t border-outline-variant flex items-center justify-center">
+        <a href="../beranda/Beranda.html" class="inline-flex items-center gap-1.5 text-label-md text-primary hover:text-secondary transition-colors duration-state-change">
+          <i data-lucide="home" class="w-4 h-4" aria-hidden="true"></i>
+          <span>Kembali ke Beranda Portal</span>
+        </a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Minimal Academic Footer -->
+  <footer class="bg-surface border-t border-outline-variant py-gutter-md">
+    <div class="max-w-7xl mx-auto px-gutter-lg flex items-center justify-between text-body-sm text-on-surface-variant">
+      <span>© 2026 Politeknik Cipta Teknologi. Sistem Informasi Manajemen Portal.</span>
+      <span>Akses Terbatas Pengelola Resmi</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const pwdInput = document.getElementById('admin-password');
+      const toggleBtn = document.getElementById('toggle-password');
+      if (pwdInput && toggleBtn) {
+        toggleBtn.addEventListener('click', () => {
+          const isPassword = pwdInput.type === 'password';
+          pwdInput.type = isPassword ? 'text' : 'password';
+          toggleBtn.innerHTML = isPassword
+            ? '<i data-lucide="eye-off" class="w-4 h-4" aria-hidden="true"></i>'
+            : '<i data-lucide="eye" class="w-4 h-4" aria-hidden="true"></i>';
+          if (window.lucide) lucide.createIcons();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

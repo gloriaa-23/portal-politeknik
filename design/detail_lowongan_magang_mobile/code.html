@@ -1,0 +1,284 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Lowongan Magang (Mobile) — Portal Politeknik Cipta Teknologi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'corporate-red': '#A6192E',
+        'dark-maroon': '#590D19',
+        'crimson-red': '#C8102E',
+        'primary': '#A6192E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEC',
+        'on-primary-container': '#400009',
+        'secondary': '#590D19',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFDADA',
+        'on-secondary-container': '#40000B',
+        'accent': '#C8102E',
+        'on-accent': '#FFFFFF',
+        'background': '#F5F6F8',
+        'on-background': '#18181B',
+        'surface': '#FFFFFF',
+        'on-surface': '#18181B',
+        'surface-variant': '#F5F6F8',
+        'on-surface-variant': '#52525B',
+        'outline': '#71717A',
+        'outline-variant': '#E4E4E7',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+      const btn = document.getElementById('menu-toggle');
+      const drawer = document.getElementById('mobile-nav-drawer');
+      if (btn && drawer) {
+        btn.addEventListener('click', () => {
+          const isHidden = drawer.hasAttribute('hidden');
+          if (isHidden) { drawer.removeAttribute('hidden'); btn.setAttribute('aria-expanded', 'true'); }
+          else { drawer.setAttribute('hidden', ''); btn.setAttribute('aria-expanded', 'false'); }
+        });
+      }
+      const applyBtn = document.getElementById('apply-btn');
+      const applyToast = document.getElementById('apply-toast');
+      applyBtn?.addEventListener('click', () => applyToast?.removeAttribute('hidden'));
+    });
+  </script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <div class="bg-secondary text-on-secondary border-b border-outline-variant">
+    <div class="px-4 py-1.5 flex items-center justify-between gap-2 text-label-sm">
+      <span class="inline-flex items-center gap-1.5 tabular-nums"><i data-lucide="phone" class="w-3.5 h-3.5 shrink-0" aria-hidden="true"></i>(021) 5890-4412</span>
+      <a href="../mobile-admin-login/LoginAdminMobile.html" class="inline-flex items-center gap-1 text-on-secondary hover:underline"><i data-lucide="shield-check" class="w-3.5 h-3.5 shrink-0" aria-hidden="true"></i>Portal Admin</a>
+    </div>
+  </div>
+
+  <header class="bg-surface border-b border-outline-variant sticky top-0 z-40">
+    <div class="px-4 py-3 flex items-center justify-between gap-3">
+      <a href="../mobile-beranda/BerandaMobile.html" class="flex items-center gap-2.5 min-w-0">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0" aria-hidden="true">
+          <rect width="40" height="40" rx="6" fill="#A6192E"></rect>
+          <path d="M20 7L31 12.5V21C31 27.6 26.2 32.8 20 34.5C13.8 32.8 9 27.6 9 21V12.5L20 7Z" stroke="#FFFFFF" stroke-width="2"></path>
+          <path d="M15 20L18.5 23.5L25.5 16.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <div class="flex flex-col min-w-0">
+          <span class="font-headline text-title-sm text-secondary leading-tight truncate">Politeknik Cipta Teknologi</span>
+          <span class="font-body text-label-sm text-on-surface-variant truncate">Pendidikan Vokasi &amp; Kemitraan</span>
+        </div>
+      </a>
+      <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Buka menu navigasi" class="w-11 h-11 rounded border border-outline-variant bg-surface text-secondary flex items-center justify-center shrink-0 hover:bg-surface-variant">
+        <i data-lucide="menu" class="w-5 h-5" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <nav id="mobile-nav-drawer" aria-label="Navigasi Utama" hidden class="bg-surface border-t border-outline-variant px-4 py-3 flex flex-col gap-1">
+      <a href="../mobile-beranda/BerandaMobile.html" class="px-3 py-2.5 rounded text-on-surface text-label-lg hover:bg-surface-variant">Beranda</a>
+      <a href="../mobile-profil-institusi/ProfilInstitusiMobile.html" class="px-3 py-2.5 rounded text-on-surface text-label-lg hover:bg-surface-variant">Profil Institusi</a>
+      <a href="../mobile-program-studi/ProgramStudiMobile.html" class="px-3 py-2.5 rounded text-on-surface text-label-lg hover:bg-surface-variant">Program Studi</a>
+      <a href="../mobile-mitra-industri/MitraIndustriMobile.html" class="px-3 py-2.5 rounded text-on-surface text-label-lg hover:bg-surface-variant">Mitra Industri</a>
+      <a href="../mobile-lowongan-magang/LowonganMagangMobile.html" aria-current="page" class="px-3 py-2.5 rounded bg-primary-container text-primary text-label-lg">Lowongan Magang</a>
+      <a href="../mobile-berita/BeritaMobile.html" class="px-3 py-2.5 rounded text-on-surface text-label-lg hover:bg-surface-variant">Berita</a>
+      <a href="../mobile-pengumuman/PengumumanMobile.html" class="px-3 py-2.5 rounded text-on-surface text-label-lg hover:bg-surface-variant">Pengumuman</a>
+      <a href="../mobile-fasilitas/FasilitasMobile.html" class="px-3 py-2.5 rounded text-on-surface text-label-lg hover:bg-surface-variant">Fasilitas</a>
+      <a href="../mobile-kontak/KontakMobile.html" class="px-3 py-2.5 rounded text-on-surface text-label-lg hover:bg-surface-variant">Kontak</a>
+    </nav>
+  </header>
+
+  <main class="flex-1 bg-background">
+
+    <!-- Header Summary -->
+    <section class="bg-surface border-b border-outline-variant px-4 py-5 flex flex-col gap-3.5">
+      <a href="../mobile-lowongan-magang/LowonganMagangMobile.html" class="inline-flex items-center gap-1.5 text-label-md text-primary self-start">
+        <i data-lucide="arrow-left" class="w-4 h-4" aria-hidden="true"></i>
+        <span>Kembali ke Daftar Lowongan</span>
+      </a>
+
+      <div class="flex items-start gap-3">
+        <div class="w-12 h-12 rounded-md bg-primary-container text-primary flex items-center justify-center shrink-0 border border-outline-variant">
+          <i data-lucide="cloud" class="w-6 h-6" aria-hidden="true"></i>
+        </div>
+        <div class="min-w-0">
+          <div class="flex flex-wrap items-center gap-2 mb-1">
+            <span role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container">
+              <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+              <span class="text-label-sm">Tersedia</span>
+            </span>
+            <span class="px-2 py-0.5 rounded bg-surface-variant text-on-surface-variant text-label-sm border border-outline-variant">Teknologi Informasi</span>
+          </div>
+          <h1 class="font-headline text-headline-sm text-secondary">Backend Developer Intern</h1>
+          <p class="text-body-md text-on-surface-variant">PT Nusantara Cloud Indonesia</p>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-1.5 text-body-sm text-on-surface-variant pt-2 border-t border-outline-variant">
+        <span class="inline-flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-primary shrink-0" aria-hidden="true"></i>Jakarta Selatan (Hybrid)</span>
+        <span class="inline-flex items-center gap-2"><i data-lucide="clock" class="w-4 h-4 text-primary shrink-0" aria-hidden="true"></i>Durasi: <strong class="text-on-surface">6 Bulan</strong></span>
+        <span class="inline-flex items-center gap-2"><i data-lucide="calendar-clock" class="w-4 h-4 text-primary shrink-0" aria-hidden="true"></i>Batas Lamaran: <strong class="text-on-surface tabular-nums">30 Juni 2026</strong></span>
+        <span class="inline-flex items-center gap-2"><i data-lucide="graduation-cap" class="w-4 h-4 text-primary shrink-0" aria-hidden="true"></i>D3 Teknik Informatika / D4 TRPL</span>
+      </div>
+
+      <div id="apply-toast" hidden class="rounded border border-success bg-success-container text-on-success-container px-3.5 py-2.5 text-body-sm">
+        Pengajuan pendaftaran magang Anda telah diteruskan ke Pusat Karier &amp; PT Nusantara Cloud Indonesia.
+      </div>
+
+      <button id="apply-btn" type="button" class="w-full inline-flex items-center justify-center gap-2 rounded bg-primary text-on-primary px-5 py-3 text-label-lg hover:bg-secondary">
+        <i data-lucide="send" class="w-4 h-4" aria-hidden="true"></i>
+        <span>Daftar Magang</span>
+      </button>
+    </section>
+
+    <!-- Details -->
+    <section class="px-4 py-6 flex flex-col gap-4">
+
+      <article class="bg-surface border border-outline-variant rounded-md p-4 shadow-sm flex flex-col gap-3">
+        <h2 class="font-headline text-title-lg text-secondary border-b border-outline-variant pb-2">Deskripsi Pekerjaan</h2>
+        <p class="text-body-md text-on-surface">
+          Bergabung bersama tim Core Platform Engineering untuk merancang, mengembangkan, dan memelihara layanan API berkinerja tinggi di PT Nusantara Cloud Indonesia.
+        </p>
+        <ul class="flex flex-col gap-2 text-body-sm text-on-surface-variant">
+          <li class="flex items-start gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-primary shrink-0 mt-0.5" aria-hidden="true"></i><span>Mengembangkan endpoint RESTful API menggunakan PHP (Laravel 13) atau Node.js.</span></li>
+          <li class="flex items-start gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-primary shrink-0 mt-0.5" aria-hidden="true"></i><span>Merancang skema basis data relasional (PostgreSQL/MySQL).</span></li>
+          <li class="flex items-start gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-primary shrink-0 mt-0.5" aria-hidden="true"></i><span>Menulis unit test otomatis serta berpartisipasi dalam code review mingguan.</span></li>
+        </ul>
+      </article>
+
+      <article class="bg-surface border border-outline-variant rounded-md p-4 shadow-sm flex flex-col gap-3">
+        <h2 class="font-headline text-title-lg text-secondary border-b border-outline-variant pb-2">Persyaratan Magang</h2>
+        <ul class="flex flex-col gap-2.5 text-body-sm text-on-surface">
+          <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-primary shrink-0 mt-0.5" aria-hidden="true"></i><span>Mahasiswa aktif D3 Teknik Informatika atau D4 TRPL (min. semester 5).</span></li>
+          <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-primary shrink-0 mt-0.5" aria-hidden="true"></i><span>Memahami OOP, struktur data, dan pengembangan backend PHP/Laravel atau Node.js.</span></li>
+          <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-primary shrink-0 mt-0.5" aria-hidden="true"></i><span>Terbiasa menggunakan query SQL dan kontrol versi Git.</span></li>
+          <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-primary shrink-0 mt-0.5" aria-hidden="true"></i><span>Melampirkan transkrip nilai sementara, CV, dan portofolio proyek.</span></li>
+        </ul>
+      </article>
+
+      <article class="bg-surface border border-outline-variant rounded-md p-4 shadow-sm flex flex-col gap-3">
+        <h2 class="font-headline text-title-lg text-secondary border-b border-outline-variant pb-2">Manfaat Program</h2>
+        <div class="grid grid-cols-2 gap-2.5">
+          <div class="bg-surface-variant border border-outline-variant rounded p-3">
+            <h3 class="font-title text-title-sm text-secondary">Uang Saku</h3>
+            <p class="text-body-sm text-on-surface-variant mt-0.5">Kompensasi bulanan &amp; tunjangan makan.</p>
+          </div>
+          <div class="bg-surface-variant border border-outline-variant rounded p-3">
+            <h3 class="font-title text-title-sm text-secondary">Mentoring</h3>
+            <p class="text-body-sm text-on-surface-variant mt-0.5">Pendampingan Senior Backend Engineer.</p>
+          </div>
+          <div class="bg-surface-variant border border-outline-variant rounded p-3">
+            <h3 class="font-title text-title-sm text-secondary">Konversi SKS</h3>
+            <p class="text-body-sm text-on-surface-variant mt-0.5">Sertifikat kompetensi industri resmi.</p>
+          </div>
+          <div class="bg-surface-variant border border-outline-variant rounded p-3">
+            <h3 class="font-title text-title-sm text-secondary">Rekrutmen</h3>
+            <p class="text-body-sm text-on-surface-variant mt-0.5">Peluang menjadi karyawan tetap.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Company Profile -->
+      <article class="bg-surface border border-outline-variant rounded-md p-4 shadow-sm flex flex-col gap-3">
+        <h2 class="font-headline text-title-lg text-secondary border-b border-outline-variant pb-2">Profil Perusahaan</h2>
+        <p class="text-body-sm text-on-surface-variant">
+          <strong class="text-secondary">PT Nusantara Cloud Indonesia</strong> — Penyedia layanan komputasi awan dan infrastruktur perangkat lunak enterprise di Jakarta Selatan.
+        </p>
+        <a href="../mobile-mitra-industri/MitraIndustriMobile.html" class="w-full inline-flex items-center justify-center rounded border border-primary bg-surface text-primary px-4 py-2 text-label-md hover:bg-primary-container">Lihat Direktori Mitra</a>
+      </article>
+
+    </section>
+
+  </main>
+
+  <footer class="bg-secondary text-on-secondary border-t border-outline">
+    <div class="px-4 py-6 flex flex-col gap-4">
+      <span class="font-headline text-title-md text-on-secondary">Politeknik Cipta Teknologi</span>
+      <p class="text-body-sm text-secondary-container">Jl. Teknologi Raya No. 88, Jakarta Selatan 12540.</p>
+    </div>
+    <div class="border-t border-outline px-4 py-3 text-body-sm text-secondary-container text-center">
+      © 2026 Politeknik Cipta Teknologi.
+    </div>
+  </footer>
+
+
+
+</body></html>
