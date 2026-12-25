@@ -1,51 +1,49 @@
-# Docker ignore file for FrankenPHP Laravel deployment
-
-# Environment files - never copy into image
+# Sensitive files
 .env
-.env.production
-.env.example
-.env.backup
-
-# Git and version control
-.git
-.gitattributes
-.gitignore
-
-# Vendor directory - installed by Composer inside image
-vendor
-
-# Node modules - installed separately
-node_modules
-
-# Docker build cache
-*.tmp
-
-# PHP Xdebug
-xdebug*
-
-# Laravel specific
-/storage/*.key
-/storage/app/*
-/storage/framework/*
-/bootstrap/cache/*.php
-
-# Caddy configuration (optional, handled separately)
-Caddyfile
-
-# Docker specific
-Dockerfile
-.dockerignore
-
-# Backup files
+.env.*
+**/.env
+**/.env.*
+*.pem
+*.key
+*.sql
+*.sqlite
 *.bak
 *.backup
+auth.json
+mcp_config.json
+.mcp.json
 
-# Log files
-*.log
+# Dependencies
+vendor/
+node_modules/
 
-# PhpStorm / IDE
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Build output
+dist/
+public/build/
+public/hot
+public/storage
+
+# Laravel cache and logs
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+bootstrap/cache/*.php
+
+# Development
+.vscode/
 .idea/
-.phpstorm/
-
-# Test files
+.antigravity/
+.opencode/
+.vercel/
 tests/
+design/
+docs/
+etc/
+*.log
+*.tmp

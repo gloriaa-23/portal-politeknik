@@ -1,5 +1,5 @@
-:80 {
+:{$PORT:80} {
     root * /app/public
-    php_fastcgi frankenphp:9000
-    file_server
+    encode zstd gzip
+    php_server
 }
