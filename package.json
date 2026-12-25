@@ -20,4 +20,7 @@
         "alpinejs": "^3.17.6",
         "lucide": "^1.96.0"
     }
+    "engines": {
+    "node": "22.x"
+},
 }
