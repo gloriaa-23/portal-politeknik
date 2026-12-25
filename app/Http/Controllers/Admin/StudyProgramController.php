@@ -51,19 +51,24 @@ class StudyProgramController extends Controller
 
     public function update(StudyProgramRequest $request, StudyProgram $studyProgram): RedirectResponse
     {
+        $oldImage = $studyProgram->image;
+
         $data = $request->validated();
 
         if ($request->hasFile('image')) {
-            $this->deleteUpload($studyProgram->image);
             $data['image'] = $this->storeUpload($request->file('image'), 'study-programs');
         } elseif ($request->boolean('remove_image')) {
-            $this->deleteUpload($studyProgram->image);
             $data['image'] = null;
         } else {
             unset($data['image']);
         }
 
         $studyProgram->update($data);
+
+        // Hapus gambar lama HANYA setelah update database berhasil
+        if ($request->hasFile('image') || $request->boolean('remove_image')) {
+            $this->deleteUpload($oldImage);
+        }
 
         return redirect()
             ->route('admin.program-studi.index')

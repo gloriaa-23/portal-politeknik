@@ -50,19 +50,24 @@ class AnnouncementController extends Controller
 
     public function update(AnnouncementRequest $request, Announcement $announcement): RedirectResponse
     {
+        $oldAttachment = $announcement->attachment;
+
         $data = $request->validated();
 
         if ($request->hasFile('attachment')) {
-            $this->deleteUpload($announcement->attachment);
             $data['attachment'] = $this->storeUpload($request->file('attachment'), 'announcements');
         } elseif ($request->boolean('remove_attachment')) {
-            $this->deleteUpload($announcement->attachment);
             $data['attachment'] = null;
         } else {
             unset($data['attachment']);
         }
 
         $announcement->update($data);
+
+        // Hapus lampiran lama HANYA setelah update database berhasil
+        if ($request->hasFile('attachment') || $request->boolean('remove_attachment')) {
+            $this->deleteUpload($oldAttachment);
+        }
 
         return redirect()
             ->route('admin.pengumuman.index')

@@ -75,19 +75,24 @@ class PartnerController extends Controller
 
     public function update(PartnerRequest $request, Partner $partner): RedirectResponse
     {
+        $oldLogo = $partner->logo;
+
         $data = $request->validated();
 
         if ($request->hasFile('logo')) {
-            $this->deleteUpload($partner->logo);
             $data['logo'] = $this->storeUpload($request->file('logo'), 'partners');
         } elseif ($request->boolean('remove_logo')) {
-            $this->deleteUpload($partner->logo);
             $data['logo'] = null;
         } else {
             unset($data['logo']);
         }
 
         $partner->update($data);
+
+        // Hapus gambar lama HANYA setelah update database berhasil
+        if ($request->hasFile('logo') || $request->boolean('remove_logo')) {
+            $this->deleteUpload($oldLogo);
+        }
 
         return redirect()
             ->route('admin.mitra-industri.index')

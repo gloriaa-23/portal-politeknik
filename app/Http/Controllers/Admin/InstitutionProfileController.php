@@ -75,14 +75,22 @@ class InstitutionProfileController extends Controller
             ]);
 
             if ($request->hasFile('director_photo')) {
-                $this->deleteUpload($director->photo);
+                // Simpan foto baru terlebih dahulu sebelum menghapus yang lama
+                $oldDirectorPhoto = $director->photo;
                 $director->photo = $this->storeUpload($request->file('director_photo'), 'directors');
+                $director->save();
+
+                // Hapus foto lama HANYA setelah unggah baru dan save berhasil
+                $this->deleteUpload($oldDirectorPhoto);
             } elseif ($request->boolean('remove_director_photo')) {
-                $this->deleteUpload($director->photo);
+                $oldDirectorPhoto = $director->photo;
                 $director->photo = null;
+                $director->save();
+
+                // Hapus foto lama setelah dihapus dari model
+                $this->deleteUpload($oldDirectorPhoto);
             }
 
-            $director->save();
             DirectorMessage::query()->whereKeyNot($director->getKey())->update(['is_active' => false]);
 
             VisionMission::query()->where('type', VisionMission::TYPE_VISION)->delete();

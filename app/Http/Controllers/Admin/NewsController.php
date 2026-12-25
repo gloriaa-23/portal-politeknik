@@ -50,19 +50,24 @@ class NewsController extends Controller
 
     public function update(NewsRequest $request, News $news): RedirectResponse
     {
+        $oldImage = $news->image;
+
         $data = $request->validated();
 
         if ($request->hasFile('image')) {
-            $this->deleteUpload($news->image);
             $data['image'] = $this->storeUpload($request->file('image'), 'news');
         } elseif ($request->boolean('remove_image')) {
-            $this->deleteUpload($news->image);
             $data['image'] = null;
         } else {
             unset($data['image']);
         }
 
         $news->update($data);
+
+        // Hapus gambar lama HANYA setelah update database berhasil
+        if ($request->hasFile('image') || $request->boolean('remove_image')) {
+            $this->deleteUpload($oldImage);
+        }
 
         return redirect()
             ->route('admin.berita.index')

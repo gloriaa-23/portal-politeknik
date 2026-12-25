@@ -48,19 +48,24 @@ class FacilityController extends Controller
 
     public function update(FacilityRequest $request, Facility $facility): RedirectResponse
     {
+        $oldImage = $facility->image;
+
         $data = $request->validated();
 
         if ($request->hasFile('image')) {
-            $this->deleteUpload($facility->image);
             $data['image'] = $this->storeUpload($request->file('image'), 'facilities');
         } elseif ($request->boolean('remove_image')) {
-            $this->deleteUpload($facility->image);
             $data['image'] = null;
         } else {
             unset($data['image']);
         }
 
         $facility->update($data);
+
+        // Hapus gambar lama HANYA setelah update database berhasil
+        if ($request->hasFile('image') || $request->boolean('remove_image')) {
+            $this->deleteUpload($oldImage);
+        }
 
         return redirect()
             ->route('admin.fasilitas.index')
