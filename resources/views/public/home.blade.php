@@ -9,7 +9,7 @@
         $d4Programs = $studyPrograms->where('degree_level', 'D4')->take(1);
         $featuredNews = $news->first();
         $secondaryNews = $news->slice(1, 2);
-        $heroImage = asset('storage/seed/hero-campus.png');
+        $heroImage = asset('images/seed/hero-campus.png');
     @endphp
 
     {{-- Hero --}}
@@ -72,7 +72,7 @@
             <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-gutter-md lg:grid-cols-12 lg:gap-gutter-xl lg:px-gutter-lg">
                 <div class="mx-auto w-full max-w-sm lg:col-span-4 lg:max-w-none">
                     <div class="rounded-lg border border-outline-variant bg-surface p-gutter-md shadow-sm">
-                        <img src="{{ $director->photoUrl() ?? asset('storage/seed/director.png') }}"
+                        <img src="{{ $director->photoUrl() ?? asset('images/seed/director.png') }}"
                              alt="{{ $director->name }}, {{ $director->position }}"
                              class="h-72 w-full rounded object-cover object-top lg:h-80">
                         <div class="pt-4">
@@ -160,7 +160,7 @@
             <div class="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
                 @foreach ($d3Programs as $program)
                     <article class="flex flex-col overflow-hidden rounded-lg border border-outline-variant bg-surface shadow-sm">
-                        <img src="{{ $program->imageUrl() ?? asset('storage/seed/lab-rpl.png') }}" alt="{{ $program->name }}" class="h-36 w-full object-cover" loading="lazy">
+                        <img src="{{ $program->imageUrl() ?? asset('images/seed/lab-rpl.png') }}" alt="{{ $program->name }}" class="h-36 w-full object-cover" loading="lazy">
                         <div class="flex flex-1 flex-col p-5">
                             <p class="text-label-sm uppercase tracking-wide text-primary">{{ $program->degreeLabel() }}</p>
                             <h3 class="mt-1 font-headline text-title-lg text-secondary">{{ $program->name }}</h3>
@@ -181,7 +181,7 @@
             @foreach ($d4Programs as $program)
                 <article class="mt-5 grid grid-cols-1 overflow-hidden rounded-lg border border-outline-variant bg-surface shadow-sm lg:grid-cols-12">
                     <div class="lg:col-span-4">
-                        <img src="{{ $program->imageUrl() ?? asset('storage/seed/prodi-trpl.png') }}" alt="{{ $program->name }}" class="h-52 w-full object-cover lg:h-full" loading="lazy">
+                        <img src="{{ $program->imageUrl() ?? asset('images/seed/prodi-trpl.png') }}" alt="{{ $program->name }}" class="h-52 w-full object-cover lg:h-full" loading="lazy">
                     </div>
                     <div class="flex flex-col justify-center p-6 lg:col-span-8 lg:p-8">
                         <div class="flex flex-wrap items-center gap-2">
@@ -321,7 +321,7 @@
 
                 @if ($featuredNews)
                     <article class="mt-6 overflow-hidden rounded-lg border border-outline-variant bg-surface shadow-sm">
-                        <img src="{{ $featuredNews->imageUrl() ?? asset('storage/seed/news-mou.png') }}" alt="{{ $featuredNews->title }}" class="h-56 w-full object-cover lg:h-72">
+                        <img src="{{ $featuredNews->imageUrl() ?? asset('images/seed/news-mou.png') }}" alt="{{ $featuredNews->title }}" class="h-56 w-full object-cover lg:h-72">
                         <div class="p-5 lg:p-6">
                             <div class="flex flex-wrap items-center gap-3 text-body-sm">
                                 <span class="rounded bg-primary-container px-2.5 py-1 text-label-sm text-primary">{{ $featuredNews->category }}</span>
@@ -414,7 +414,7 @@
             <div class="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
                 @foreach ($facilities as $facility)
                     <article class="overflow-hidden rounded-lg border border-outline-variant bg-surface shadow-sm {{ $loop->first ? 'lg:col-span-2' : '' }}">
-                        <img src="{{ $facility->imageUrl() ?? asset('storage/seed/lab-rpl.png') }}" alt="{{ $facility->name }}" class="h-48 w-full object-cover" loading="lazy">
+                        <img src="{{ $facility->imageUrl() ?? asset('images/seed/lab-rpl.png') }}" alt="{{ $facility->name }}" class="h-48 w-full object-cover" loading="lazy">
                         <div class="p-5">
                             <p class="text-label-sm uppercase tracking-wide text-primary">{{ $facility->category }}</p>
                             <h3 class="mt-1.5 font-headline text-title-lg text-secondary">{{ $facility->name }}</h3>

@@ -28,7 +28,7 @@
                 @forelse ($programs as $program)
                     <article class="flex flex-col overflow-hidden rounded-lg border border-outline-variant bg-surface shadow-sm">
                         <div class="relative">
-                            <img src="{{ $program->imageUrl() ?? asset('storage/seed/lab-rpl.png') }}" alt="{{ $program->name }}" class="h-44 w-full object-cover" loading="lazy">
+                            <img src="{{ $program->imageUrl() ?? asset('images/seed/lab-rpl.png') }}" alt="{{ $program->name }}" class="h-44 w-full object-cover" loading="lazy">
                             <span class="absolute left-4 top-4 rounded bg-surface/95 px-2.5 py-1 text-label-sm text-secondary shadow-sm">{{ $program->degreeLabel() }}</span>
                         </div>
                         <div class="flex flex-1 flex-col p-5">

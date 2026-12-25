@@ -63,7 +63,7 @@
                 {{-- Lokasi Kampus --}}
                 <div class="lg:col-span-7">
                     <div class="overflow-hidden rounded-lg border border-outline-variant bg-surface shadow-sm">
-                        <img src="{{ asset('storage/seed/campus-contact.jpg') }}" alt="Suasana kawasan kampus Politeknik Cipta Teknologi di Jakarta Selatan" class="h-64 w-full object-cover lg:h-80">
+                        <img src="{{ asset('images/seed/campus-contact.jpg') }}" alt="Suasana kawasan kampus Politeknik Cipta Teknologi di Jakarta Selatan" class="h-64 w-full object-cover lg:h-80">
                         <div class="p-5 lg:p-6">
                             <p class="text-label-md uppercase tracking-wider text-primary">Lokasi Kampus</p>
                             <h2 class="mt-1.5 font-headline text-headline-sm text-secondary">{{ $profile->map_label ?? 'Kawasan Pendidikan Terpadu Jakarta Selatan' }}</h2>

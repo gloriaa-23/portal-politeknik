@@ -83,7 +83,7 @@
             <div class="mx-auto grid max-w-7xl grid-cols-1 items-start gap-8 px-gutter-md lg:grid-cols-12 lg:gap-gutter-xl lg:px-gutter-lg">
                 <div class="lg:col-span-4">
                     <div class="rounded-lg border border-outline-variant bg-surface p-4 shadow-sm">
-                        <img src="{{ $director->photoUrl() ?? asset('storage/seed/director.png') }}" alt="{{ $director->name }}, {{ $director->position }}" class="h-80 w-full rounded object-cover object-top">
+                        <img src="{{ $director->photoUrl() ?? asset('images/seed/director.png') }}" alt="{{ $director->name }}, {{ $director->position }}" class="h-80 w-full rounded object-cover object-top">
                         <div class="px-1 pt-4 pb-1">
                             <h3 class="font-headline text-title-md text-secondary">{{ $director->name }}</h3>
                             <p class="mt-0.5 text-body-sm text-on-surface-variant">{{ $director->position }}@if ($director->period) ({{ $director->period }})@endif</p>

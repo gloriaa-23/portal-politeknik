@@ -3,6 +3,7 @@
 namespace App\Models\Concerns;
 
 use Illuminate\Support\Facades\Storage;
+use Illuminate\Support\Str;
 
 trait HasImageUrl
 {
@@ -11,6 +12,12 @@ trait HasImageUrl
         $path = $this->{$column ?? $this->imageColumn()};
 
         if (blank($path)) {
+            return null;
+        }
+
+        // If path starts with 'seed/', it's a local seed image - return null
+        // so the Blade template fallback (asset('images/seed/...')) is used
+        if (Str::startsWith($path, 'seed/')) {
             return null;
         }
 

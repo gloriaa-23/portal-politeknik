@@ -39,7 +39,7 @@
                         @endif
 
                         <figure class="mt-6">
-                            <img src="{{ $news->imageUrl() ?? asset('storage/seed/news-campus.png') }}" alt="{{ $news->title }}" class="h-60 w-full rounded-md object-cover lg:h-96">
+                            <img src="{{ $news->imageUrl() ?? asset('images/seed/news-campus.png') }}" alt="{{ $news->title }}" class="h-60 w-full rounded-md object-cover lg:h-96">
                             <figcaption class="mt-2 text-body-sm text-on-surface-variant">{{ $news->title }} &mdash; Dokumentasi {{ $news->author ?? 'Humas Kampus' }}.</figcaption>
                         </figure>
 
@@ -110,7 +110,7 @@
                     <div class="mt-6 grid grid-cols-1 gap-5 md:grid-cols-3">
                         @foreach ($related as $item)
                             <article class="overflow-hidden rounded-lg border border-outline-variant bg-surface shadow-sm">
-                                <img src="{{ $item->imageUrl() ?? asset('storage/seed/news-campus.png') }}" alt="{{ $item->title }}" class="h-40 w-full object-cover" loading="lazy">
+                                <img src="{{ $item->imageUrl() ?? asset('images/seed/news-campus.png') }}" alt="{{ $item->title }}" class="h-40 w-full object-cover" loading="lazy">
                                 <div class="p-5">
                                     <div class="flex flex-wrap items-center gap-2.5 text-body-sm">
                                         <span class="rounded bg-primary-container px-2.5 py-1 text-label-sm text-primary">{{ $item->category }}</span>

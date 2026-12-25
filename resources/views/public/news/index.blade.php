@@ -21,7 +21,7 @@
                     <p class="text-label-md uppercase tracking-wider text-primary">Berita Utama &bull; Sorotan Redaksi</p>
                     <article class="mt-4 grid grid-cols-1 overflow-hidden rounded-lg border border-outline-variant bg-surface shadow-sm lg:grid-cols-12">
                         <div class="lg:col-span-6">
-                            <img src="{{ $featured->imageUrl() ?? asset('storage/seed/news-mou.png') }}" alt="{{ $featured->title }}" class="h-60 w-full object-cover lg:h-full">
+                            <img src="{{ $featured->imageUrl() ?? asset('images/seed/news-mou.png') }}" alt="{{ $featured->title }}" class="h-60 w-full object-cover lg:h-full">
                         </div>
                         <div class="flex flex-col justify-center p-5 lg:col-span-6 lg:p-8">
                             <div class="flex flex-wrap items-center gap-3 text-body-sm">
@@ -97,7 +97,7 @@
                 <div class="mt-5 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
                     @foreach ($news as $item)
                         <article class="flex flex-col overflow-hidden rounded-lg border border-outline-variant bg-surface shadow-sm">
-                            <img src="{{ $item->imageUrl() ?? asset('storage/seed/news-campus.png') }}" alt="{{ $item->title }}" class="h-44 w-full object-cover" loading="lazy">
+                            <img src="{{ $item->imageUrl() ?? asset('images/seed/news-campus.png') }}" alt="{{ $item->title }}" class="h-44 w-full object-cover" loading="lazy">
                             <div class="flex flex-1 flex-col p-5">
                                 <div class="flex flex-wrap items-center gap-2.5 text-body-sm">
                                     <span class="rounded bg-primary-container px-2.5 py-1 text-label-sm text-primary">{{ $item->category }}</span>

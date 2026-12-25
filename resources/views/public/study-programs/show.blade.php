@@ -130,7 +130,7 @@
 
                 <aside class="lg:col-span-4">
                     <div class="overflow-hidden rounded-lg border border-outline-variant bg-surface shadow-sm lg:sticky lg:top-24">
-                        <img src="{{ $program->imageUrl() ?? asset('storage/seed/lab-rpl.png') }}" alt="{{ $program->name }}" class="h-56 w-full object-cover">
+                        <img src="{{ $program->imageUrl() ?? asset('images/seed/lab-rpl.png') }}" alt="{{ $program->name }}" class="h-56 w-full object-cover">
                         <div class="p-5">
                             <h2 class="font-headline text-title-lg text-secondary">Tertarik Bergabung?</h2>
                             <p class="mt-2 text-body-md text-on-surface-variant">Temukan lowongan magang industri yang relevan dengan program studi {{ $program->name }}.</p>
